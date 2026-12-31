@@ -108,3 +108,8 @@ retreat_assistant/data/    Versioned full itinerary and knowledge
 tests/                     Workflow and HTTP integration tests
 docs/                      Test records, architecture, requirement traceability
 ```
+### SDAIA Academy — Advanced Agentic AI Systems Engineering
+
+This project was developed as the final project for the Advanced Agentic AI Systems Engineering program at SDAIA Academy.
+
+**Course Reference:** [SDAIA Academy GitHub](https://github.com/SDAIAAcademy)
